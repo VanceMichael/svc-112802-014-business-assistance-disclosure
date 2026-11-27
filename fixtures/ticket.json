@@ -4,7 +4,8 @@
     "business": "B-77",
     "contact": "C-fin",
     "branch": "设备融资",
-    "channel": "会客厅"
+    "channel": "会客厅",
+    "requesterConfirmedLink": "T-a2"
   },
   {
     "id": "T-a2",

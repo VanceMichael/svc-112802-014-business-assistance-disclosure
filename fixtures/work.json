@@ -7,7 +7,9 @@
     "needs": [
       "设备清单",
       "现金流"
-    ]
+    ],
+    "assignee": "bank-clerk-next",
+    "handoffAt": "2026-12-08T12:00:00+08:00"
   },
   {
     "id": "W-b1",
