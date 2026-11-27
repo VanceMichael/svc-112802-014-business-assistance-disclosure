@@ -1,0 +1,36 @@
+[
+  {
+    "id": "RP-1",
+    "work": "W-a1",
+    "uses": [
+      "e-fin1"
+    ],
+    "audience": [
+      "C-fin"
+    ],
+    "kind": "补材料"
+  },
+  {
+    "id": "RP-2",
+    "work": "W-b1",
+    "uses": [
+      "e-safe"
+    ],
+    "audience": [
+      "C-safe"
+    ],
+    "kind": "办结"
+  },
+  {
+    "id": "RP-3",
+    "work": "W-a1",
+    "uses": [
+      "e-fin1"
+    ],
+    "audience": [
+      "C-fin"
+    ],
+    "kind": "未签",
+    "author": "bank-clerk-old"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "e-fin1",
+    "ticket": "T-a1",
+    "factKey": "设备清单",
+    "scope": [
+      "desk",
+      "bank-3"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "e-fin2",
+    "ticket": "T-a1",
+    "factKey": "现金流",
+    "scope": [
+      "desk"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "e-safe",
+    "ticket": "T-b1",
+    "factKey": "场地使用",
+    "scope": [
+      "desk",
+      "zone-review"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "e-fin1c",
+    "ticket": "T-a1",
+    "factKey": "设备清单",
+    "scope": [
+      "desk"
+    ],
+    "revision": 2
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "W-a1",
+    "agency": "bank-3",
+    "ticket": "T-a1",
+    "acceptance": "接办",
+    "needs": [
+      "设备清单",
+      "现金流"
+    ]
+  },
+  {
+    "id": "W-b1",
+    "agency": "zone-review",
+    "ticket": "T-b1",
+    "acceptance": "待分派",
+    "needs": [
+      "场地使用"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "T-a1",
+    "business": "B-77",
+    "contact": "C-fin",
+    "branch": "设备融资",
+    "channel": "会客厅"
+  },
+  {
+    "id": "T-a2",
+    "business": "B-77",
+    "contact": "C-lab",
+    "branch": "设备融资",
+    "channel": "网上"
+  },
+  {
+    "id": "T-b1",
+    "business": "B-77",
+    "contact": "C-safe",
+    "branch": "场地验收",
+    "channel": "会客厅"
+  }
+]
