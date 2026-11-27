@@ -5,14 +5,18 @@
     "contact": "C-fin",
     "branch": "设备融资",
     "channel": "会客厅",
-    "requesterConfirmedLink": "T-a2"
+    "requesterConfirmedLink": "T-a2",
+    "confirmedMatter": "M-77",
+    "confirmedAt": "2026-12-08T09:00:00+08:00"
   },
   {
     "id": "T-a2",
     "business": "B-77",
     "contact": "C-lab",
     "branch": "设备融资",
-    "channel": "网上"
+    "channel": "网上",
+    "confirmedMatter": "M-77",
+    "requesterConfirmedLink": "T-a1"
   },
   {
     "id": "T-b1",

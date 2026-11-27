@@ -19,5 +19,15 @@
     "needs": [
       "场地使用"
     ]
+  },
+  {
+    "id": "W-a2",
+    "agency": "lab-review",
+    "ticket": "T-a2",
+    "acceptance": "接办",
+    "needs": [
+      "空载试制许可"
+    ],
+    "assignee": "lab-clerk"
   }
 ]

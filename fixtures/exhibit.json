@@ -35,6 +35,18 @@
     "scope": [
       "desk"
     ],
-    "revision": 2
+    "revision": 2,
+    "revises": "e-fin1",
+    "effectiveAt": "2026-12-08T11:50:00+08:00"
+  },
+  {
+    "id": "e-lab1",
+    "ticket": "T-a2",
+    "factKey": "空载试制许可",
+    "scope": [
+      "desk",
+      "lab-review"
+    ],
+    "revision": 1
   }
 ]

@@ -33,5 +33,31 @@
     "kind": "未签",
     "author": "bank-clerk-old",
     "sentAt": null
+  },
+  {
+    "id": "RP-4",
+    "work": "W-a2",
+    "uses": [
+      "e-lab1"
+    ],
+    "audience": [
+      "C-lab"
+    ],
+    "kind": "办结",
+    "sentAt": "2026-12-08T13:15:00+08:00"
+  },
+  {
+    "id": "RP-5",
+    "work": "W-a1",
+    "uses": [
+      "e-fin1"
+    ],
+    "audience": [
+      "C-fin"
+    ],
+    "kind": "历史读取确认",
+    "author": "bank-clerk-old",
+    "sentAt": "2026-12-08T11:45:00+08:00",
+    "receivedAt": "2026-12-08T12:20:00+08:00"
   }
 ]
