@@ -8,6 +8,8 @@
   "type": "module",
   "scripts": {
     "records": "node lib/inspect.mjs",
+    "start": "node lib/http/server.mjs",
+    "demo": "node lib/demo.mjs",
     "test": "node --test"
   }
 }
